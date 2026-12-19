@@ -7,3 +7,5 @@ Mega-Mods-Slap-Pack, version 1 (launch day, 19 December 2026).
 **Server rules:** PvP is always on. Land claims show on the map but don't protect blocks.
 
 Minecraft 1.21.1, NeoForge 21.1.267.
+
+**Keybinds:** conflicts are fixed on a fresh install. JJK keeps R, G, V, B, X, Z, H and Left Alt. Bending uses the side mouse buttons plus C, Y, U and O. Zoom is on Caps Lock. Keys from smaller mods that clashed are unbound; rebind them in Options → Controls if you want them.
