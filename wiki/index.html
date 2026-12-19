@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mega-Mods-Slap-Pack player guide</title>
+<meta name="claude:search" content="A player guide for the Mega-Mods-Slap-Pack Minecraft modpack: server rules, installing, and starter guides for Middle Management, Jujutsu Sorcery, bending, pirates, casino, furniture, Grand Tides, Mekanism, Powah, Create, Ars Nouveau and Apotheosis, with the full Middle Management wiki inside.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#111318,#e9ecf5);--mute:light-dark(#4b5160,#a3aabb);--strip:#1240e0;--zone:light-dark(#eef2ff,#141a30);--line:light-dark(#d6dbea,#262d46);--hot:light-dark(#d4002a,#ff5a72);--ok:light-dark(#0f7a3a,#4fd48a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(26px,3.4vw,36px);margin-top:.2em}h3{font-size:20px;margin-top:1.4em}
+p,li{max-width:72ch}a{color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--strip);color:#fff}
+header p{color:#dfe6ff;font-size:18px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px);display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+nav .scroll{display:flex;gap:4px;flex:1;overflow-x:auto}
+nav a{flex:none;text-decoration:none;padding:10px 10px;border-radius:6px;font-size:14px;color:var(--mute)}
+nav a:hover,nav a:focus-visible{background:var(--zone);color:var(--ink)}
+input{font:16px Inter,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-height:44px;width:220px}
+input:focus-visible,a:focus-visible{outline:3px solid var(--strip);outline-offset:2px}
+section{border-top:1px solid var(--line)}
+section:nth-of-type(even){background:var(--zone)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
+.box{border:1px solid var(--line);border-radius:8px;padding:16px 18px;background:var(--bg)}
+.box h3{margin-top:0}
+.tag{font-size:13px;font-weight:600;color:var(--mute)}
+.hot{color:var(--hot);font-weight:600}
+.big{font:700 clamp(30px,4vw,44px)/1 "Space Grotesk",sans-serif;color:var(--hot)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:"Space Grotesk",sans-serif}
+.scroll{overflow-x:auto}
+ol li,ul li{margin-bottom:.35em}
+.hide{display:none}
+pre,code{font-family:ui-monospace,monospace;font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style>
+</head><body>
+<header class="band"><div class="wrap">
+<h1>Mega-Mods-Slap-Pack: player guide</h1>
+<p>What's on the server, what each of the big mods does, and how to get started. Minecraft 1.21.1, NeoForge, built on All the Mods 10.</p>
+<p><a href="middle-management/index.html" style="color:#fff;font-weight:600">Open the full Middle Management wiki (with pictures) &rarr;</a></p>
+</div></header>
+
+<nav aria-label="Sections"><div class="scroll">
+<a href="#rules">Server rules</a><a href="#install">Installing</a><a href="#mm">Middle Management</a><a href="#jjk">Jujutsu Sorcery</a><a href="#atla">Bending</a><a href="#pirate">Pirate Legends</a><a href="#casino">Grand Casino</a><a href="#furniture">FurniturePlus</a><a href="#tides">Grand Tides</a><a href="#mek">Mekanism</a><a href="#powah">Powah</a><a href="#create">Create</a><a href="#ars">Ars Nouveau</a><a href="#apoth">Apotheosis</a>
+</div><input id="q" type="search" placeholder="Filter sections" aria-label="Filter sections"></nav>
+
+<section id="rules" class="band"><div class="wrap">
+<h2>Server rules you should know on day one</h2>
+<ul>
+<li><b>PvP is always on</b>, everywhere.</li>
+<li><b>Land claims are labels, not walls.</b> FTB Chunks still lets you claim land and shows it on the map, but claimed blocks can be broken, blown up and looted. Build defenses.</li>
+<li>Press <b>R</b> on an item in JEI for its recipe and <b>U</b> for its uses.</li>
+</ul>
+</div></section>
+
+<section id="install" class="band"><div class="wrap">
+<h2>Installing the pack</h2>
+<ol>
+<li>Download <code>Mega-Mods-Slap-Pack.zip</code> from the GitHub release.</li>
+<li>In the CurseForge app: <b>Create Custom Profile</b>, then <b>Import</b>, and pick the zip. Don't unzip it.</li>
+<li>Give Minecraft at least 10 GB of RAM in the profile settings. All the Mods packs are heavy.</li>
+<li>Launch, then join the server address your host gives you.</li>
+</ol>
+</div></section>
+
+<section id="mm" class="band"><div class="wrap">
+<h2>Middle Management: get a job at the company</h2>
+<p>A mysterious company has built office towers in your world. Walk in, pass the interview, take the job. Daily tasks pay credits, promotions unlock gear and machines, and the story goes somewhere strange.</p>
+<ul>
+<li>One tower is guaranteed 200 to 450 blocks from 0,0. The pack's structure compass can find it.</li>
+<li>Answer the terminal's interview to get hired. Your keycard is yours for good and is kept on death.</li>
+<li>Your desk computer gives tasks every Minecraft day. Level 3 opens credits and the company store.</li>
+<li>Guards protect employees. Be nice to the guards.</li>
+</ul>
+<p><b><a href="middle-management/index.html">The full Middle Management wiki</a></b> has every item, machine, creature and level, with in-game pictures.</p>
+</div></section>
+
+<section id="jjk" class="band"><div class="wrap">
+<h2>Jujutsu Sorcery: cursed techniques and curses</h2>
+<p>Every player is born with an innate cursed technique, rolled at random the first time they join (a few get a Heavenly Restriction instead). Your technique and cursed energy show on the HUD.</p>
+<ul>
+<li><b>Controls:</b> R, G, V and B use your technique's moves; Left Alt dodges; X opens your Domain once you unlock it.</li>
+<li><b>Grades:</b> you start at Grade 4. Kill curses with your technique or cursed tools to earn XP and climb to Grade 3, 2, 1 and Special Grade. Each grade adds health and cursed energy and unlocks new moves.</li>
+<li><b>Cursed sites</b> (ruined shrines, schools, chapels and more) are sealed curse nests. Clear them for an offering.</li>
+<li><b>Cursed Workbench</b> crafts cursed tools and armor from curse drops. Read each item's tooltip.</li>
+<li><b>Sukuna's fingers</b> make you stronger, but Sukuna may take over your body. Be careful who is near you when you eat one.</li>
+<li>Some techniques are rare, Limitless most of all. The roll is random for everyone.</li>
+</ul>
+</div></section>
+
+<section id="atla" class="band"><div class="wrap">
+<h2>Bending (Avatar): water, earth, fire and air</h2>
+<ul>
+<li>Learn an element from its scroll. Scrolls are found at temples: Earth Kingdom Temple (desert, badlands), Northern Water Tribe (snowy biomes), Southern Air Temple (mountain peaks) and Sun Warrior Ruins (Nether warped forest).</li>
+<li>Scrolls are used up when you read them.</li>
+<li>You rank up by defeating mobs: Adept, Skilled, Expert, then Master with a Master Scroll.</li>
+<li>The Avatar State needs Master in one element and the other three learned.</li>
+<li>The Glider Staff lets you glide.</li>
+</ul>
+</div></section>
+
+<section id="pirate" class="band"><div class="wrap">
+<h2>Pirate Legends: ships, temples and treasure</h2>
+<table><thead><tr><th>Structure</th><th>Where</th><th>What's there</th></tr></thead><tbody>
+<tr><td>Black Pearl</td><td>Warm and lukewarm oceans</td><td>A pirate ship with a captain who fights back, and treasure</td></tr>
+<tr><td>Temple of Poseidon</td><td>Deep lukewarm ocean</td><td>The Trident of Poseidon</td></tr>
+<tr><td>Fountain of Youth</td><td>Jungles</td><td>Water of the Fountain: extra hearts for a while</td></tr>
+<tr><td>Tortuga</td><td>Jungles</td><td>A pirate town full of chests</td></tr>
+</tbody></table>
+<p>These structures are rare. Bring a boat and a full kit.</p>
+</div></section>
+
+<section id="casino" class="band"><div class="wrap">
+<h2>Grand Casino</h2>
+<p>A casino that spawns on mushroom islands. Swap emeralds for chips at the Cashier and play blackjack, roulette, plinko, slots, the wheel and dice. Odds are set like a real casino: the house always wins in the long run. Play for fun.</p>
+</div></section>
+
+<section id="furniture" class="band"><div class="wrap">
+<h2>FurniturePlus</h2>
+<p>Furniture and decoration for your base: chairs, tables, lights, shelves and more. Rare sky islands hold a few chests.</p>
+</div></section>
+
+<section id="tides" class="band"><div class="wrap">
+<h2>Grand Tides: pirate buildings for MineColonies</h2>
+<p>A style pack for MineColonies with 248 pirate-themed buildings: a Skull Rock town hall, docks, stilt taverns, lighthouses and more. Pick "Grand Tides" as your colony's style and the builder builds them, using blocks you supply. Nothing from it spawns in the world on its own.</p>
+</div></section>
+
+<section id="mek" class="band"><div class="wrap">
+<h2>Mekanism: machines, ore processing and power armor</h2>
+<ul>
+<li>Start with an <b>Enrichment Chamber</b>: two dusts per ore instead of one ingot.</li>
+<li>Later machines raise that to 3, 4 and 5 ingots per ore.</li>
+<li>The <b>Digital Miner</b> mines ores in an area for you.</li>
+<li>Endgame: the <b>MekaSuit</b> and <b>Meka-Tool</b>. This pack uses All the Mods' rebalance, so the Meka-Tool hits hard.</li>
+<li>Radiation is on. Handle nuclear materials carefully.</li>
+</ul>
+</div></section>
+
+<section id="powah" class="band"><div class="wrap">
+<h2>Powah: simple, strong power</h2>
+<ul>
+<li>A <b>Furnator</b> burns any fuel for power on day one.</li>
+<li>The <b>Energizing Orb</b> with Energizing Rods crafts every tier's materials.</li>
+<li>Tiers run Starter, Basic, Hardened, Blazing, Niotic, Spirited and Nitro. Reactors are the big late-game generator.</li>
+<li>The <b>Player Transmitter</b> charges what you carry, wirelessly.</li>
+</ul>
+</div></section>
+
+<section id="create" class="band"><div class="wrap">
+<h2>Create: gears, contraptions and automation</h2>
+<ul>
+<li>Power comes from water wheels, windmills and steam engines, measured in stress units, not FE.</li>
+<li>Mixers, presses, fans and crushing wheels process items. Press <b>W</b> on a Create item in JEI to watch a Ponder tutorial.</li>
+<li>Create Aeronautics is in the pack: you can build flying ships.</li>
+</ul>
+</div></section>
+
+<section id="ars" class="band"><div class="wrap">
+<h2>Ars Nouveau: write your own spells</h2>
+<ul>
+<li>Get a Worn Notebook, then build a Scribe's Table to unlock glyphs.</li>
+<li>A spell is a form (Projectile, Touch, Self, Underfoot) plus effects and augments, written in your Spell Book.</li>
+<li>Starbuncles and other familiars automate chores; Warp Scrolls take you home.</li>
+<li>Several add-ons are included: Ars Elemental, Ars Technica, Ars Additions and more.</li>
+</ul>
+</div></section>
+
+<section id="apoth" class="band"><div class="wrap">
+<h2>Apotheosis: loot rarity, gems and deep enchanting</h2>
+<ul>
+<li>Weapons and armor drop with random bonus stats and a rarity, from Common to Mythic.</li>
+<li>Socket gems into gear for extra stats.</li>
+<li>The enchanting table uses bookshelf stats (Eterna, Quanta, Arcana) and goes past vanilla levels.</li>
+<li>Elite boss mobs spawn in the world. They drop the best loot.</li>
+</ul>
+</div></section>
+
+<footer class="band" style="background:var(--strip);color:#fff"><div class="wrap"><p>Mega-Mods-Slap-Pack player guide, 19 December 2026. Middle Management wiki generated from the mod's own files.</p></div></footer>
+<script>
+{const q=document.getElementById('q'),secs=[...document.querySelectorAll('section')];
+q.addEventListener('input',()=>{const s=q.value.trim().toLowerCase();for(const x of secs)x.classList.toggle('hide',!!s&&!x.textContent.toLowerCase().includes(s))});}
+</script>
+</body></html>
