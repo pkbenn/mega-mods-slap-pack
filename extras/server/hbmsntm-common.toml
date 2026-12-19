@@ -1,0 +1,309 @@
+[general]
+	#Enable debugging mode.
+	enableDebugMode = false
+	#If enabled, shows the 'Loaded mod!' chat message as well as update notifications when joining a world.
+	enableMOTD = true
+	#Logs uses of the detonator, nuclear explosions, missile launches, grenades, etc.
+	enableExtendedLogging = true
+	#Has bomber planes spawn in closer to the target for use with smaller render distances.
+	enableBomberShortMode = false
+	#Enabling this will disable log spam created by unregistered items in ComparableStack instances.
+	enableSilentCompStackErrors = false
+	#If enabled, will handle keybinds that would otherwise be ignored due to overlapping.
+	enableKeybindOverlap = true
+	#Toggles spawn of the old (new???) cloud particle when vanilla explosion effect occurs
+	enableExplosionEffects = true
+	#Requires large large machines to have a proper foundation, or else they tilt and break. Independent from the 528 version of this config, which does the same, but only works with 528 enabled
+	"enableMachineGravity " = false
+	#It does what the name implies.
+	enableExpensiveMode = false
+	#Hides items you can't get in survival yet (their machine or system isn't ported) from the creative tabs and JEI. Items the original never let you obtain stay visible.
+	hideUnported = true
+
+[nukes]
+	#Radius of the Gadget.
+	# Default: 150
+	# Range: > 0
+	gadgetRadius = 150
+	#Radius of Little Boy.
+	# Default: 120
+	# Range: > 0
+	boyRadius = 120
+	#Radius of Fat Man.
+	# Default: 175
+	# Range: > 0
+	manRadius = 175
+	#Radius of Ivy Mike.
+	# Default: 250
+	# Range: > 0
+	mikeRadius = 250
+	#Radius of Tsar Bomba.
+	# Default: 500
+	# Range: > 0
+	tsarRadius = 500
+	#Radius of the Prototype.
+	# Default: 150
+	# Range: > 0
+	prototypeRadius = 150
+	#Radius of F.L.E.I.J.A.
+	# Default: 50
+	# Range: > 0
+	fleijaRadius = 50
+	#Radius of the blue rinse.
+	# Default: 150
+	# Range: > 0
+	soliniumRadius = 150
+	#Radius of the N2 mine.
+	# Default: 200
+	# Range: > 0
+	n2Radius = 200
+	#Radius of the nuclear missile
+	# Default: 100
+	# Range: > 0
+	missileRadius = 100
+	#Radius of the antimatter missile and both antimatter warheads (a server addition). Keep it below tsarRadius.
+	# Default: 400
+	# Range: > 0
+	antimatterRadius = 400
+	#Whether a destroyed Dead Hand launches its linked pads (a server addition). Off: it is just an armoured block.
+	deadHandEnabled = true
+	#Tell every player in chat when a Dead Hand goes off.
+	deadHandAnnounce = true
+	#Load (and generate) the chunks a big missile's blast will reach as soon as it is launched, so the explosion doesn't generate them on the spot. A server addition.
+	missilePreload = true
+	#How many target chunks are requested per tick while preloading. Higher finishes sooner but puts more load on chunk generation at once.
+	# Default: 8
+	# Range: 1 ~ 256
+	preloadChunksPerTick = 8
+	#Radius of a MIRV.
+	# Default: 100
+	# Range: > 0
+	mirvRadius = 100
+	#Radius of the Fatman Launcher.
+	# Default: 35
+	# Range: > 0
+	fatmanRadius = 35
+	#Radius of the nuka grenade.
+	# Default: 25
+	# Range: > 0
+	nukaRadius = 25
+	#Radius of dropped anti schrabidium.
+	# Default: 20
+	# Range: > 0
+	aSchrabRadius = 20
+	#Lowest peak a launched missile climbs to, in blocks above its launch pad (a server addition). Short flights get extra lift in the middle of the flight; where they land does not change. 0 = the original arc.
+	# Default: 500
+	# Range: 0 ~ 2000
+	missileMinApex = 500
+
+[explosion]
+	#Toggles the spawning of meteors.
+	enableMeteorStrikes = true
+	#Toggles meteor showers, which start with a 1% chance for every spawned meteor.
+	enableMeteorShowers = true
+	#Toggles the particle effect created by falling meteors.
+	enableMeteorTails = true
+	#Toggles rare, special meteor types with different impact effects.
+	enableSpecialMeteors = true
+	#The probability of a meteor spawning during meteor shower (an average of once every nTH ticks).
+	# Default: 18000
+	# Range: > 1
+	meteorStrikeChance = 18000
+	#Max duration of meteor shower in ticks.
+	# Default: 36000
+	# Range: > 1
+	meteorShowerDuration = 36000
+	#Minimum amount of milliseconds per tick allocated for mk5 chunk processing.
+	# Default: 50
+	# Range: > 0
+	mk5BlastTime = 50
+	#Base speed of MK3 system (old and schrabidium) detonations (Blocks / tick)
+	# Default: 1024
+	# Range: > 0
+	propBlastSpeed = 1024
+	#Radius of fallout area (base radius * value in percent)
+	# Default: 100
+	# Range: > 0
+	falloutRange = 100
+	#How many ticks to wait for the next fallout chunk computation
+	# Default: 4
+	# Range: > 0
+	falloutDelay = 4
+	#How long an explosion can be unloaded until it dies in seconds. Based of system time. 0 disables the effect.
+	# Default: 0
+	# Range: > 0
+	limitExplosionLifespan = 0
+
+[dangerous_drops]
+	#Whether antimatter cells should explode when dropped.
+	dropCell = true
+	#Whether singularities and black holes should spawn when dropped.
+	dropSing = true
+	#Whether rigged star blaster cells should explode when dropped.
+	dropStar = true
+	#Whether xen crystals should move blocks when dropped.
+	dropCrys = true
+	#Whether dead man's explosives should explode when dropped.
+	dropDead = true
+
+[tools]
+	#Limits veinminer's recursive function
+	# Default: 1000
+	# Range: > 0
+	recursionDepth = 1000
+	#Determines whether veinminer can break stone
+	recursionStone = false
+	#Determines whether veinminer can break netherrack
+	recursionNetherrack = false
+	#Allows AoE ability
+	hammerAbility = true
+	#Allows veinminer ability
+	abilityVein = true
+	#Allow luck (fortune) ability
+	abilityLuck = true
+	#Allow silk touch ability
+	abilitySilk = true
+	#Allow auto-smelter ability
+	abilityFurnace = true
+	#Allow auto-shredder ability
+	abilityShredder = true
+	#Allow auto-centrifuge ability
+	abilityCentrifuge = true
+	#Allow auto-crystallizer ability
+	abilityCrystallizer = true
+	#Allow mercury touch ability (digging redstone gives mercury)
+	abilityMercury = true
+	#Allow explosion ability
+	abilityExplosion = true
+
+[mobs]
+	#Whether pressing O should allow the player to duck.
+	enableDucks = true
+	#A multiplier for soot emitted
+	# Default: 1.0
+	# Range: 4.9E-324 ~ 1.7976931348623157E308
+	pollutionMult = 1.0
+
+[radiation]
+	#RAD/s in the nether.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.7976931348623157E308
+	hellRad = 0.1
+	#Radiation in RADs required for fog to spawn.
+	# Default: 100
+	# Range: > 0
+	fogRad = 100
+	#1:n chance of fog spawning every second.
+	# Default: 20
+	# Range: > 0
+	fogRadChance = 20
+	#Whether high radiation levels should perform changes in the world.
+	worldRadEffects = true
+	#Toggles player contamination (and negative effects from radiation poisoning).
+	enableContamination = true
+	#Toggles the world radiation system (chunk radiation only, some blocks use an AoE!).
+	enableChunkRads = true
+	#Whether smog should be visible
+	enableSootFog = true
+	#How much soot is required for smog to become visible
+	# Default: 35.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	sootFogThreshold = 35.0
+	#The divisor for smog, higher numbers will require more soot for the same smog density
+	# Default: 120.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	sootFogDivisor = 120.0
+
+[hazards]
+	#When turned on, all asbestos hazards are disabled.
+	disableAsbestos = false
+	#When turned on, all coal dust hazards are disabled.
+	disableCoaldust = true
+	#When turned on, all hot hazards are disabled.
+	disableHot = false
+	#When turned on, all explosive hazards are disabled.
+	disableExplosive = false
+	#When turned on, all hydroactive hazards are disabled.
+	disableHydroactive = false
+	#When turned on, all blinding hazards are disabled.
+	disableBlinding = false
+
+[pollution]
+	#If disabled, none of the polltuion related things will work.
+	enablePol = true
+
+[biomes]
+	#Enables the biome change caused by nuclear explosions
+	craterBiome = true
+	#RAD/s for the crater biome
+	# Default: 5.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	craterBiomeRad = 5.0
+	#RAD/s for the inner crater biome
+	# Default: 25.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	craterBiomeInnerRad = 25.0
+	#RAD/s for the outer crater biome
+	# Default: 0.5
+	# Range: 0.0 ~ 1.7976931348623157E308
+	craterBiomeOuterRad = 0.5
+	#Multiplier for RAD/s in crater biomes when in water
+	# Default: 5.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	craterBiomeWaterMultiplier = 5.0
+
+#528 Mode: Please proceed with caution!
+#528-Modus: Lassen Sie Vorsicht walten!
+#способ-528: действовать с осторожностью!
+[528]
+	#The central toggle for 528 mode
+	enable528 = false
+	#Requires most large machines to have a proper foundation, or else they tilt and break
+	enable528MachineGravity = true
+
+#Will most likely break standard progression!
+#However, the game gets generally easier and more enjoyable for casual players.
+#Progression-braking recipes are usually not too severe, so the mode is generally server-friendly!
+["LESS BULLSHIT MODE"]
+	#The central toggle for LBS mode. Forced OFF when 528 is enabled!
+	enableLBSM = false
+
+[forge_energy]
+	#Lets HBM machines, generators and batteries exchange power with Forge Energy (FE) mods.
+	feCompatEnabled = true
+	#How many FE one HE is worth. 1.0 = one to one. Rounding always goes against the player, so converting back and forth never creates energy.
+	# Default: 1.0
+	# Range: 0.01 ~ 1000.0
+	fePerHe = 1.0
+
+[blast_wave]
+	#Nukes use the staged blast wave: it travels outward, breaks glass and leaves far out, wood further in and stone only near the crater, and hills shelter what is behind them. False = the old ray-traced crater.
+	blastWave = true
+	#How fast the blast wave travels, in blocks per tick. 17 is roughly the speed of sound.
+	# Default: 17.0
+	# Range: 1.0 ~ 200.0
+	waveSpeed = 17.0
+	#Milliseconds per server tick the blast wave may spend. Lower = smoother TPS, slower destruction.
+	# Default: 8
+	# Range: 1 ~ 50
+	blastBudgetMs = 8
+	#The thermal pulse sets scattered fires in the outer blast zone.
+	blastFires = true
+	#Players within this many blocks see the mushroom cloud and flash, even far beyond render distance (works with Distant Horizons).
+	# Default: 4096
+	# Range: 256 ~ 32768
+	farVisualRange = 4096
+	#Reactor-meltdown wasteland turns 1 in this many uranium ores into schrabidium ore (the original's 100). 0 = never.
+	# Default: 100
+	# Range: 0 ~ 1000000
+	schrabOreChance = 100
+	#Crater radius as a fraction of the bomb's radius. Every damage zone scales with it: stone breaks out to about 1.4 crater radii, trees are blown down further out and buildings across the whole radius. 0.25 = the first versions of this port (small craters), 0.4 = default. Bigger values take longer to finish.
+	# Default: 0.4
+	# Range: 0.1 ~ 0.8
+	craterFraction = 0.4
+	#Depth of the crater bowl at its centre, as a fraction of the crater radius. 0.6 = the first versions of this port.
+	# Default: 0.35
+	# Range: 0.05 ~ 1.0
+	craterDepth = 0.35
+	#The blast wave knocks trees over in the outer zone: trunks fall flat, pointing away from ground zero. False = trunks are only stripped of leaves.
+	fellTrees = true
