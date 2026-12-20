@@ -25,6 +25,12 @@ If Minecraft was open when you copied it, it saves over the file on exit: close 
 - Graves: death backups kept 24 hours (op: `/epitaphs recover`).
 - SecurityCraft camera chunk-loading capped at 64.
 
+**Files on this release**
+- `Mega-Mods-Slap-Pack.zip`: the whole pack. This is the only file most people need.
+- `options.txt`: the keybinds (see "Fix your controls").
+- `middlemanagement-0.9.3.jar` and `config-server-core-1.0.0.jar`: the same jars that are inside the zip, here on their own for a server that just needs them swapped into `mods/`.
+- `wiki.zip`: the wikis.
+
 **Wikis:** `wiki.zip` holds the player guide and the full Middle Management wiki with pictures. Unzip it and open `index.html`.
 
 **Server owners:** in `mods/`, delete `jacobserverinfosource-1.0.0.jar` (if still there), the old `config-server-core-1.0.0.jar` and any older `middlemanagement-*.jar`, then add the new `config-server-core-1.0.0.jar` and `middlemanagement-0.9.3.jar` (both are in the pack zip under `overrides/mods/`). Copy the pack's `overrides/config/` over the server's `config/` and `overrides/kubejs/server_scripts/slap_pack_tweaks.js` into `kubejs/server_scripts/`. If the world has its own `world/serverconfig/`, copy `hbmsntm-server.toml`, `securitycraft-server.toml` and `epitaphs/epitaphs-server.toml` there too (that folder wins). Restart, then run `gamerule mobExplosionDropDecay false` once in the console so creeper blasts drop every block they break. Safe on the existing world (back it up first). Players must also update: the add-on runs on both sides.
