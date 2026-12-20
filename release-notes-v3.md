@@ -28,7 +28,7 @@ If Minecraft was open when you copied it, it saves over the file on exit: close 
 **Files on this release**
 - `Mega-Mods-Slap-Pack.zip`: the whole pack. This is the only file most people need.
 - `options.txt`: the keybinds (see "Fix your controls").
-- `middlemanagement-0.9.3.jar` and `config-server-core-1.0.0.jar`: the same jars that are inside the zip, here on their own for a server that just needs them swapped into `mods/`.
+- `middlemanagement-0.9.3.jar` and `config-server-core-1.0.0.jar`: the same jars that are inside the zip, here on their own too.
 - `wiki.zip`: the wikis.
 
 **Wikis:** `wiki.zip` holds the player guide and the full Middle Management wiki with pictures. Unzip it and open `index.html`.
@@ -47,7 +47,7 @@ Stop the server and back up the world folder first. Everything below happens in 
    - `atla-neoforge-1.21.1-3.0.0 (1).jar` (a duplicate download)
    - the library jars `domum-ornamentum-*`, `geckolib-neoforge-*`, `structurize-*` and `blockui-*`: step 2 puts back the exact versions the pack uses, and two versions of one library crash the server
    - Keep `voxy-0.2.16-beta+1.21.11.jar`. It looks out of place but the pack needs it.
-2. **Add to `mods/`:** open the pack zip, go to `overrides/mods/`, copy every jar in it into the server's `mods/`, replace when asked. (Or use the separate `middlemanagement-0.9.3.jar` and `config-server-core-1.0.0.jar` from this release if step 1 already cleaned everything else.)
+2. **Add to `mods/`:** open the pack zip, go to `overrides/mods/`, copy every jar in it into the server's `mods/`, replace when asked.
 3. **Configs:** copy the zip's `overrides/config/` over the server's `config/` (replace when asked), and `overrides/kubejs/server_scripts/slap_pack_tweaks.js` into `kubejs/server_scripts/`. If the world has a `world/serverconfig/` folder, also copy `hbmsntm-server.toml`, `securitycraft-server.toml` and `epitaphs/epitaphs-server.toml` from `overrides/defaultconfigs/` into it (that folder wins over `config/`).
 4. Start the server and run `gamerule mobExplosionDropDecay false` once in the console so creeper blasts drop every block they break.
 
