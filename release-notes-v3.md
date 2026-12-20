@@ -14,6 +14,7 @@ If Minecraft was open when you copied it, it saves over the file on exit: close 
 **New since v2**
 - Middle Management 0.9.3: ornithopter patrols removed (they lagged towers; old ones delete themselves), rush jobs (+50% pay if on time), unread memos must be read before taking new tasks, the keycard gets its own Curios slot and stays on death, your vehicle goes back into your inventory when you step off, Lost Interns point to the nearest branch.
 - JJK curses leave company guards and villagers alone, and guards leave curses alone.
+- Ten Shadows: a destroyed shikigami can be tamed again after 30 minutes (Divine Dogs just come back).
 - From Middle Management 0.9.2: dying in the Unpaid Overtime drops you back where you went in, so your grave is reachable. Kept items no longer vanish when that happens.
 - Same for JJK domains, Mahou Tsukai Reality Marbles and Compact Machines. Falling into the void kills you at your last solid ground instead.
 - The add-on jar is now called `config-server-core-1.0.0.jar` (it replaces `jacobserverinfosource-1.0.0.jar`).
