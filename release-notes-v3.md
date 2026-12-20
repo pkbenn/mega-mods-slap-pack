@@ -12,7 +12,9 @@ CurseForge ignores the keybinds that ship inside the pack, so they reset to the 
 If Minecraft was open when you copied it, it saves over the file on exit: close the game and copy it again.
 
 **New since v2**
-- Middle Management 0.9.2: dying in the Unpaid Overtime drops you back where you went in, so your grave is reachable. Kept items no longer vanish when that happens.
+- Middle Management 0.9.3: ornithopter patrols removed (they lagged towers; old ones delete themselves), rush jobs (+50% pay if on time), unread memos must be read before taking new tasks, the keycard gets its own Curios slot and stays on death, your vehicle goes back into your inventory when you step off, Lost Interns point to the nearest branch.
+- JJK curses leave company guards and villagers alone, and guards leave curses alone.
+- From Middle Management 0.9.2: dying in the Unpaid Overtime drops you back where you went in, so your grave is reachable. Kept items no longer vanish when that happens.
 - Same for JJK domains, Mahou Tsukai Reality Marbles and Compact Machines. Falling into the void kills you at your last solid ground instead.
 - The add-on jar is now called `config-server-core-1.0.0.jar` (it replaces `jacobserverinfosource-1.0.0.jar`).
 - JJK HUD is bigger: size 1.0 (was 0.6, cards 0.8).
@@ -24,4 +26,4 @@ If Minecraft was open when you copied it, it saves over the file on exit: close 
 
 **Wikis:** `wiki.zip` holds the player guide and the full Middle Management wiki with pictures. Unzip it and open `index.html`.
 
-**Server owners:** in `mods/`, delete `jacobserverinfosource-1.0.0.jar` and `middlemanagement-0.9.1.jar`, then add `config-server-core-1.0.0.jar` and `middlemanagement-0.9.2.jar` (both are in the pack zip under `overrides/mods/`). Copy the pack's `overrides/config/` over the server's `config/` and `overrides/kubejs/server_scripts/slap_pack_tweaks.js` into `kubejs/server_scripts/`. If the world has its own `world/serverconfig/`, copy `hbmsntm-server.toml`, `securitycraft-server.toml` and `epitaphs/epitaphs-server.toml` there too (that folder wins). Restart. Safe on the existing world.
+**Server owners:** in `mods/`, delete `jacobserverinfosource-1.0.0.jar` (if still there), the old `config-server-core-1.0.0.jar` and any older `middlemanagement-*.jar`, then add the new `config-server-core-1.0.0.jar` and `middlemanagement-0.9.3.jar` (both are in the pack zip under `overrides/mods/`). Copy the pack's `overrides/config/` over the server's `config/` and `overrides/kubejs/server_scripts/slap_pack_tweaks.js` into `kubejs/server_scripts/`. If the world has its own `world/serverconfig/`, copy `hbmsntm-server.toml`, `securitycraft-server.toml` and `epitaphs/epitaphs-server.toml` there too (that folder wins). Restart, then run `gamerule mobExplosionDropDecay false` once in the console so creeper blasts drop every block they break. Safe on the existing world (back it up first). Players must also update: the add-on runs on both sides.

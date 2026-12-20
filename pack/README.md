@@ -6,4 +6,4 @@ GitHub won't take a file over 100 MB, so the zip is split. Download both parts i
 - **7-Zip:** right-click the `.001` file, 7-Zip, Combine files.
 - **Mac/Linux:** `cat Mega-Mods-Slap-Pack.zip.0* > Mega-Mods-Slap-Pack.zip`
 
-MD5 of the joined zip: `eaf5e628a01b30d89a5013f403a57885`
+MD5 of the joined zip: `2999d6288d4db7b01bf19b0fe7da7f2b`
