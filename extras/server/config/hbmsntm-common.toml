@@ -108,11 +108,11 @@
 	#The probability of a meteor spawning during meteor shower (an average of once every nTH ticks).
 	# Default: 18000
 	# Range: > 1
-	meteorStrikeChance = 18000
+	meteorStrikeChance = 72000
 	#Max duration of meteor shower in ticks.
 	# Default: 36000
 	# Range: > 1
-	meteorShowerDuration = 36000
+	meteorShowerDuration = 6000
 	#Minimum amount of milliseconds per tick allocated for mk5 chunk processing.
 	# Default: 50
 	# Range: > 0
@@ -216,7 +216,7 @@
 
 [hazards]
 	#When turned on, all asbestos hazards are disabled.
-	disableAsbestos = false
+	disableAsbestos = true
 	#When turned on, all coal dust hazards are disabled.
 	disableCoaldust = true
 	#When turned on, all hot hazards are disabled.
@@ -224,9 +224,9 @@
 	#When turned on, all explosive hazards are disabled.
 	disableExplosive = false
 	#When turned on, all hydroactive hazards are disabled.
-	disableHydroactive = false
+	disableHydroactive = true
 	#When turned on, all blinding hazards are disabled.
-	disableBlinding = false
+	disableBlinding = true
 
 [pollution]
 	#If disabled, none of the polltuion related things will work.
