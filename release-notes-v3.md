@@ -44,8 +44,10 @@ Stop the server and back up the world folder first. Everything below happens in 
    - the unbalanced originals: `atla-neoforge-1.21.1-3.0.0.jar`, `furnitureplus-1.0.0.jar`, `grand-casino-neoforge-1.21.1-1.0.0.jar`, `pirate-legends-neoforge-1.21.1-2.0.0.jar`, `grandtides-0.1.jar` (any of these WITHOUT `-balanced` in the name)
    - any `sclaynes_world` jar
    - any `jjk-sorcery` jar older than 0.59.0
+   - `atla-neoforge-1.21.1-3.0.0 (1).jar` (a duplicate download)
+   - the library jars `domum-ornamentum-*`, `geckolib-neoforge-*`, `structurize-*` and `blockui-*`: step 2 puts back the exact versions the pack uses, and two versions of one library crash the server
    - Keep `voxy-0.2.16-beta+1.21.11.jar`. It looks out of place but the pack needs it.
-2. **Add to `mods/`:** open the pack zip, go to `overrides/mods/`, copy every jar in it into the server's `mods/`, replace when asked. (Or use the separate `middlemanagement-0.9.3.jar` and `config-server-core-1.0.0.jar` from this release if steps 1 already cleaned everything else.)
+2. **Add to `mods/`:** open the pack zip, go to `overrides/mods/`, copy every jar in it into the server's `mods/`, replace when asked. (Or use the separate `middlemanagement-0.9.3.jar` and `config-server-core-1.0.0.jar` from this release if step 1 already cleaned everything else.)
 3. **Configs:** copy the zip's `overrides/config/` over the server's `config/` (replace when asked), and `overrides/kubejs/server_scripts/slap_pack_tweaks.js` into `kubejs/server_scripts/`. If the world has a `world/serverconfig/` folder, also copy `hbmsntm-server.toml`, `securitycraft-server.toml` and `epitaphs/epitaphs-server.toml` from `overrides/defaultconfigs/` into it (that folder wins over `config/`).
 4. Start the server and run `gamerule mobExplosionDropDecay false` once in the console so creeper blasts drop every block they break.
 
