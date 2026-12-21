@@ -15,6 +15,7 @@ for %%p in (sodium* iris* reeses* immediatelyfast* borderless* crash_assistant* 
 )
 
 rem Old versions of our jars and the unfixed originals they replace.
+for %%f in ("mods\decorationsplus-*.jar") do if /i not "%%~nxf"=="decorationsplus-1.0.0-balanced.jar" move /y "%%f" "mods-removed\" >nul
 for %%f in ("mods\middlemanagement-*.jar") do if /i not "%%~nxf"=="middlemanagement-0.9.3.jar" move /y "%%f" "mods-removed\" >nul
 for %%p in (jacobserverinfosource* liamfixes* sclaynes* jjk-sorcery-0.57*) do (
   for %%f in ("mods\%%p.jar") do move /y "%%f" "mods-removed\" >nul

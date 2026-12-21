@@ -5,7 +5,7 @@ Mega-Mods-Slap-Pack v3 - server files
    It moves client-only mods (Sodium, Iris, FancyMenu, ...), old versions of our jars and duplicate
    library jars into mods-removed\. Nothing is deleted.
 3. Unzip this zip into the server folder and say yes to replacing files.
-   It adds our 13 jars to mods\, plus config\, defaultconfigs\, kubejs\ and world\serverconfig\.
+   It adds our 14 jars to mods\, plus config\, defaultconfigs\, kubejs\ and world\serverconfig\.
    If your world folder is not called "world", move the files from world\serverconfig\ into <your world>\serverconfig\.
 4. Start the server with Java 21. Then run once in the console:  gamerule mobExplosionDropDecay false
 

@@ -45,6 +45,7 @@ If the controls reset again, Minecraft was open when you copied the file. Close 
 - **Middle Management 0.9.3:** ornithopter patrols removed (they caused lag; old ones delete themselves), rush jobs (+50% pay if on time), new memos must be read before taking new tasks, the keycard has its own Curios slot and stays on death, your vehicle goes back into your inventory when you step off, Lost Interns point to the nearest branch.
 - **JJK:** curses leave company guards and villagers alone (and guards leave curses alone). Ten Shadows: a destroyed shikigami can be tamed again after 30 minutes (Divine Dogs just come back). The HUD is bigger (size 1.0).
 - **Deaths:** dying in the Unpaid Overtime, a JJK domain, a Reality Marble or a Compact Machine happens back where you went in, so your grave is reachable. Falling into the void kills you at your last solid ground. Kept items no longer vanish when that happens.
+- **New mod: Decorations Plus** (balanced build, `decorationsplus-1.0.0-balanced.jar`). If a server or player has a plain `decorationsplus` jar without `-balanced`, it must be deleted (the server .bat does this).
 - **Quest book:** two Middle Management chapters (a guide, and Achievements with rewards).
 - **Raids:** JJK techniques can't break SecurityCraft blocks. FTB Ultimine can't vein-mine SecurityCraft or company alloy blocks, glass and doors.
 - **HBM:** meteors about once an hour near a player (was every 15 min), showers last 5 min; asbestos off; rain no longer blows up water-reactive items; nukes can't break blocks within 64 of spawn.
@@ -58,5 +59,5 @@ If the controls reset again, Minecraft was open when you copied the file. Close 
 | `options.txt` | Players: the keybind fix |
 | `Mega-Mods-Slap-Pack-server-files.zip` | Server owner |
 | `FIX-SERVER-MODS.bat` | Server owner |
-| `middlemanagement-0.9.3.jar`, `config-server-core-1.0.0.jar` | Already inside both zips; here on their own just in case |
+| `middlemanagement-0.9.3.jar`, `config-server-core-1.0.0.jar`, `decorationsplus-1.0.0-balanced.jar` | Already inside both zips; here on their own just in case |
 | `wiki.zip` | Anyone: unzip and open `index.html` for the player guide and the Middle Management wiki |
