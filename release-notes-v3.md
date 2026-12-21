@@ -29,26 +29,16 @@ If Minecraft was open when you copied it, it saves over the file on exit: close 
 - `Mega-Mods-Slap-Pack.zip`: the whole pack. This is the only file most people need.
 - `options.txt`: the keybinds (see "Fix your controls").
 - `middlemanagement-0.9.3.jar` and `config-server-core-1.0.0.jar`: the same jars that are inside the zip, here on their own too.
+- `Mega-Mods-Slap-Pack-server-files.zip` and `FIX-SERVER-MODS.bat`: for the server (see below).
 - `wiki.zip`: the wikis.
 
 **Wikis:** `wiki.zip` holds the player guide and the full Middle Management wiki with pictures. Unzip it and open `index.html`.
 
 **Server owners: updating an existing server**
-Stop the server and back up the world folder first. Everything below happens in the server folder.
+Use `Mega-Mods-Slap-Pack-server-files.zip` and `FIX-SERVER-MODS.bat` from this release, not the player zip. Copying a player's mods folder onto a server crashes it (Sodium and other client-only mods), and the old pack zips added a second copy of some library jars.
+1. Stop the server and back up the server folder.
+2. Put `FIX-SERVER-MODS.bat` in the server folder next to `mods\` and double-click it. It moves client-only mods, old versions of our jars and duplicate libraries into `mods-removed\`. Nothing is deleted.
+3. Unzip the server files zip into the server folder, replace everything. If your world folder isn't called `world`, move the files from `world\serverconfig\` into your world's `serverconfig\`.
+4. Start the server with Java 21, then run `gamerule mobExplosionDropDecay false` once in the console.
 
-1. **Delete from `mods/`** whichever of these are there. Two copies of the same mod, old and new, will crash the server.
-   - any `middlemanagement-*.jar` (0.9.0, 0.9.1, 0.9.2...)
-   - `jacobserverinfosource-1.0.0.jar` (renamed, now `config-server-core-1.0.0.jar`)
-   - `config-server-core-1.0.0.jar` (the old copy, it gets replaced)
-   - `liamfixes-1.0.0.jar`
-   - the unbalanced originals: `atla-neoforge-1.21.1-3.0.0.jar`, `furnitureplus-1.0.0.jar`, `grand-casino-neoforge-1.21.1-1.0.0.jar`, `pirate-legends-neoforge-1.21.1-2.0.0.jar`, `grandtides-0.1.jar` (any of these WITHOUT `-balanced` in the name)
-   - any `sclaynes_world` jar
-   - any `jjk-sorcery` jar older than 0.59.0
-   - `atla-neoforge-1.21.1-3.0.0 (1).jar` (a duplicate download)
-   - the library jars `domum-ornamentum-*`, `geckolib-neoforge-*`, `structurize-*` and `blockui-*`: step 2 puts back the exact versions the pack uses, and two versions of one library crash the server
-   - Keep `voxy-0.2.16-beta+1.21.11.jar`. It looks out of place but the pack needs it.
-2. **Add to `mods/`:** open the pack zip, go to `overrides/mods/`, copy every jar in it into the server's `mods/`, replace when asked.
-3. **Configs:** copy the zip's `overrides/config/` over the server's `config/` (replace when asked), and `overrides/kubejs/server_scripts/slap_pack_tweaks.js` into `kubejs/server_scripts/`. If the world has a `world/serverconfig/` folder, also copy `hbmsntm-server.toml`, `securitycraft-server.toml` and `epitaphs/epitaphs-server.toml` from `overrides/defaultconfigs/` into it (that folder wins over `config/`).
-4. Start the server and run `gamerule mobExplosionDropDecay false` once in the console so creeper blasts drop every block they break.
-
-Safe on the existing world. Every player must update to this zip too: the add-on runs on both sides, and a mismatch stops them joining.
+Safe on the existing world. Every player must update to the player zip too: the add-on runs on both sides, and a mismatch stops them joining.
