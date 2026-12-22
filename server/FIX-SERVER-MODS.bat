@@ -1,5 +1,5 @@
 @echo off
-rem Mega-Mods-Slap-Pack v3: moves client-only, outdated and duplicate jars out of mods\ into mods-removed\.
+rem Mega-Mods-Slap-Pack v4: moves client-only, outdated and duplicate jars out of mods\ into mods-removed\.
 rem Nothing is deleted. If the server later says a mod is missing, move that one jar back.
 cd /d "%~dp0"
 if not exist "mods\" (
@@ -16,8 +16,8 @@ for %%p in (sodium* iris* reeses* immediatelyfast* borderless* crash_assistant* 
 
 rem Old versions of our jars and the unfixed originals they replace.
 for %%f in ("mods\decorationsplus-*.jar") do if /i not "%%~nxf"=="decorationsplus-1.0.0-balanced.jar" move /y "%%f" "mods-removed\" >nul
-for %%f in ("mods\middlemanagement-*.jar") do if /i not "%%~nxf"=="middlemanagement-0.9.3.jar" move /y "%%f" "mods-removed\" >nul
-for %%p in (jacobserverinfosource* liamfixes* sclaynes* jjk-sorcery-0.57*) do (
+for %%f in ("mods\middlemanagement-*.jar") do if /i not "%%~nxf"=="middlemanagement-0.9.4.jar" move /y "%%f" "mods-removed\" >nul
+for %%p in (jacobserverinfosource* liamfixes* sclaynes* jjk-sorcery-* jjk-additions-0.5*) do (
   for %%f in ("mods\%%p.jar") do move /y "%%f" "mods-removed\" >nul
 )
 for %%n in ("grandtides-0.1.jar" "atla-neoforge-1.21.1-3.0.0.jar" "atla-neoforge-1.21.1-3.0.0 (1).jar" "furnitureplus-1.0.0.jar" "grand-casino-neoforge-1.21.1-1.0.0.jar" "pirate-legends-neoforge-1.21.1-2.0.0.jar") do (

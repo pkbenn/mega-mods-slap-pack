@@ -1,4 +1,4 @@
-Mega-Mods-Slap-Pack v3 - server files
+Mega-Mods-Slap-Pack v4 - server files
 
 1. Stop the server. Back up the whole server folder (at least the world folder).
 2. Put FIX-SERVER-MODS.bat in the server folder (next to mods\) and double-click it.
