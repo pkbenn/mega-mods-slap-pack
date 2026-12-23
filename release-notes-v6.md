@@ -60,6 +60,7 @@ If the controls reset again, Minecraft was open when you copied the file. Close 
   - Every faction base has a named commander. Kill the commander and the nuke is called off.
   - When scouts find you, you get an on-screen warning and a countdown bar. Type `/hunted` to check whether you're being hunted.
   - Base chests hold loot that fits each base.
+  - At most 4 nukes go off at the same time, Kiloton's and HBM's counted together. The rest wait their turn. Ops can change it with `/gamerule maxNukesAtOnce`.
   - A Faction Compass points to their nearest base. Bases only appear in Overworld land nobody has explored yet.
   - The faction's bombs are small (0.03 to 0.1 kilotons) instead of the default 100. That is set in `kiloton_escalation-server.toml`, which this release puts in `world\serverconfig\`. Don't delete it.
 
